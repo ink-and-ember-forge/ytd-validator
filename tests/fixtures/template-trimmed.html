@@ -1,0 +1,65 @@
+<div id="page-container" class="gwella" data-base-version="3.6.0">
+  <nav aria-label="breadcrumb" id="breadcrumb-nav">
+    <ol id="breadcrumb-nav__list">
+      <li><a href="/">Home</a></li>
+      <li>Current page title</li>
+    </ol>
+  </nav>
+  <header class="header"><img id="header-img" src="x.png" alt="" /></header>
+  <div class="main-grid standard-container">
+    <nav id="table-of-contents" aria-labelledby="table-of-contents-heading">
+      <p id="table-of-contents-heading">Table of Contents</p>
+      <ul>
+        <li><a href="#professional-requirements" class="toc-link">Professional requirements</a></li>
+        <li><a href="#icon-box-toggle" class="toc-link">Icon Box Toggle</a></li>
+      </ul>
+    </nav>
+    <div class="content-column">
+      <h1 id="header-h1">Page title</h1>
+      <div id="at-a-glance"><h2 id="at-a-glance-heading">At a glance</h2><ul><li>One</li></ul></div>
+      <div class="content-body">
+        <section id="professional-requirements">
+          <h2>Professional requirements</h2>
+          <div class="accordion" id="accordion-professional-requirements">
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="accordion-professional-requirements-heading-topic-one">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordion-professional-requirements-collapse-topic-one" aria-expanded="false" aria-controls="accordion-professional-requirements-collapse-topic-one">
+                  <span class="accordion-button-text">Topic one</span>
+                </button>
+              </h3>
+              <div id="accordion-professional-requirements-collapse-topic-one" class="accordion-collapse collapse" aria-labelledby="accordion-professional-requirements-heading-topic-one" data-bs-parent="#accordion-professional-requirements">
+                <div class="accordion-body"><p>Content.</p></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="icon-box-toggle">
+          <h2>Icon Box Toggle</h2>
+          <div class="data-icons-grid" id="icon-toggle-icon-box-toggle">
+            <div class="data-icon-trigger" onclick="openAccordion(this, 'icon-toggle-icon-box-toggle-content-meetings')" onkeydown="openAccordionKey(event, this, 'icon-toggle-icon-box-toggle-content-meetings')" tabindex="0" role="button" aria-expanded="false" aria-controls="icon-toggle-icon-box-toggle-content-meetings">
+              <div class="data-icon-card"><img src="a.png" alt="" /><h3>Meetings</h3></div>
+            </div>
+          </div>
+          <div class="content-display" id="icon-toggle-icon-box-toggle-content-meetings"><p>An example</p></div>
+        </section>
+        <section id="resources">
+          <h2>Resources</h2>
+          <div class="cards-grid"><div class="card">
+            <a href="https://example.org" class="stretched-link" target="_blank" rel="noopener noreferrer" aria-label="People toolkit (PDF, 21.5MB) (opens in a new tab)">
+              <strong>People toolkit <i class="fa-solid fa-up-right-from-square"></i></strong>
+              <span class="file-size">(PDF, 21.5MB)</span>
+            </a>
+          </div></div>
+          <div class="buttons">
+            <a href="https://example.org" target="_blank" rel="noopener noreferrer" aria-label="Don't apply now (opens in a new tab)">Don&#39;t apply now <i class="fa-solid fa-up-right-from-square button-icon"></i></a>
+          </div>
+          <div class="table-scroll" role="region" aria-label="Light rows" tabindex="0">
+            <table><caption>Light rows</caption><thead><tr><th scope="col">Band</th><th scope="col">Support</th></tr></thead>
+            <tbody><tr><td>5</td><td>Preceptor &amp; buddy</td></tr><tr><td>6</td><td>Preceptor</td></tr></tbody></table>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+  <button class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-circle-chevron-up" aria-hidden="true"></i><span>Back to Top</span></button>
+</div>

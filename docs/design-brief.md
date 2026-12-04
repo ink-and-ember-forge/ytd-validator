@@ -70,11 +70,14 @@ The clickable item rule fires only when support is missing. Adapted controls wit
 - **Unused CSS:** scripts are assumed not to add classes. Exception: a small ignore-list of Bootstrap runtime class names (e.g. `show`, `collapsing`) so they are not flagged.
 - **Template:** a new version is coming from the builder (better heading hierarchy and IDs). Do not add it as a sample until then.
 
+- **ID convention is recommended, not required.** A name that doesn't look right shows as a "Check this" warning (🟡), never as a definite error. Shell IDs (`page-container`, `header-h1`, `table-of-contents*`, `at-a-glance*`, `breadcrumb-nav*`, `header-img`) are exempt.
+- **First build (v0.1.0)** is in `site/`, published to GitHub Pages by `.github/workflows/pages.yml`. It was built before any real fault samples existed, so thresholds are untested against real pages.
+
 ### Proposed (not yet agreed)
 
-- ID convention: sections `{h2 words}`; components `{component}-{nearest heading words}`; parts `{container id}-{part}-{item words}`. Lowercase, hyphenated, first five words, accents folded, `-2`/`-3` for repeats within a parent. Replaces the `-panel` suffix idea.
+- ID convention detail: sections `{h2 words}`; components `{component}-{nearest heading words}`; parts `{container id}-{part}-{item words}`. Lowercase, hyphenated, first five words, accents folded, `-2`/`-3` for repeats within a parent. Replaces the `-panel` suffix idea.
 - Findings carry a confidence tier: Definite / Check this / Human (checklist only).
-- Widen "ARIA points to nothing" to all references (`data-bs-target`, `href="#…"`, `for`, handler string arguments).
+- Widen "ARIA points to nothing" to all references. Built as a separate 🟠 "Link or reference points to nothing" rule, labelled "Extra rule" in the tool (covers `href="#…"`, `data-bs-target`, `for`, handler string arguments, and IDs/selectors a script looks for).
 
 ## Limits and next steps
 

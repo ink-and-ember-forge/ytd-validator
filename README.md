@@ -11,11 +11,21 @@ Only code edited inside the CMS shell, pasted into three boxes and checked toget
 2. Content inside `<main>`
 3. Final script tag
 
-## Planned shape
+## Running it
+Open `site/index.html` in a browser (no build step), or use the published GitHub Pages site.
+Tests: `npm install && npm test` (rules engine, run against jsdom).
+
+## Publishing
+`.github/workflows/pages.yml` deploys only the `site/` folder to GitHub Pages on pushes to `main`
+(and on manual run). The repo is public, so anything in `site/` is public: never put real page code there.
+
+## Shape
 A single local web page. First version: nine rules (see the brief), findings ranked by severity,
 grouped repeats, a re-check diff, and a downloadable per-page report.
 
 ## Layout
+- `site/` – the checker (`checker.js` rules engine, `app.js` page, `index.html`, `style.css`)
+- `tests/` – engine tests and synthetic fixtures
 - `docs/` – design brief and decisions
 - `samples/faulty/` – real faulty snippets, ideally one or more per rule
 - `samples/clean/` – known-good snippets, to catch false positives

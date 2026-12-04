@@ -1,0 +1,11 @@
+{
+  "name": "ytd-validator",
+  "private": true,
+  "description": "Gwella page checker: a local, client-side tutor for page code",
+  "scripts": {
+    "test": "node --test tests/checker.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^26.0.0"
+  }
+}

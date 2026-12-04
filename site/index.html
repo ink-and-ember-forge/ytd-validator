@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Gwella page checker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+<header class="top">
+  <h1>Gwella page checker</h1>
+  <p class="lede">Paste your page code. The checker points out what looks wrong and why, with a hint to help you work it out. It never changes your code, and nothing you paste leaves this browser tab.</p>
+</header>
+
+<main>
+  <section aria-labelledby="in-h" class="panel">
+    <h2 id="in-h">Your page</h2>
+    <div class="meta">
+      <label><span>Page name</span> <input id="page-name" type="text" autocomplete="off" placeholder="e.g. Ward manager hub"></label>
+      <label><span>Checked by <span class="opt">(optional)</span></span> <input id="checked-by" type="text" autocomplete="off"></label>
+    </div>
+
+    <div class="boxes">
+      <div class="box">
+        <label for="box-style"><span class="num">1</span> Style block</label>
+        <p class="help" id="help-style">The CSS, with or without the <code>&lt;style&gt;</code> tags.</p>
+        <textarea id="box-style" aria-describedby="help-style" spellcheck="false" wrap="off" autocomplete="off"></textarea>
+      </div>
+      <div class="box">
+        <label for="box-content"><span class="num">2</span> Content inside &lt;main&gt;</label>
+        <p class="help" id="help-content">The <code>page-container</code> div, including that tag.</p>
+        <textarea id="box-content" aria-describedby="help-content" spellcheck="false" wrap="off" autocomplete="off"></textarea>
+      </div>
+      <div class="box">
+        <label for="box-script"><span class="num">3</span> Final script tag</label>
+        <p class="help" id="help-script">The script, with or without the <code>&lt;script&gt;</code> tags.</p>
+        <textarea id="box-script" aria-describedby="help-script" spellcheck="false" wrap="off" autocomplete="off"></textarea>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="check" type="button" class="primary">Check my code</button>
+      <button id="download" type="button" disabled>Download report</button>
+      <button id="clear" type="button" class="quiet">Clear all</button>
+    </div>
+  </section>
+
+  <section id="results" class="panel" aria-labelledby="res-h" tabindex="-1">
+    <h2 id="res-h">Results</h2>
+    <div id="live" aria-live="polite">
+      <p class="empty">Paste your code above and choose <strong>Check my code</strong>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Gwella page checker <span id="ver"></span>. The checker finds some problems, not all of them. It can say "no automated issues found", never "this page passes". A person still needs to test with a keyboard and read the page.</p>
+</footer>
+
+<script src="checker.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
