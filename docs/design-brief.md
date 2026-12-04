@@ -63,12 +63,25 @@ The clickable item rule fires only when support is missing. Adapted controls wit
 - Accented letters are simplified in the ID only.
 - Long headings are cut to around five words.
 
+## Decisions log
+
+- **Scope of "content":** everything inside the `page-container` div, including that tag (breadcrumb, header, ToC, h1, at-a-glance, sections, back-to-top). The surrounding document shell (head, Bootstrap/Font Awesome links) is out of scope.
+- **No shell copy.** The tool checks only the code pasted in and never references the CMS shell.
+- **Unused CSS:** scripts are assumed not to add classes. Exception: a small ignore-list of Bootstrap runtime class names (e.g. `show`, `collapsing`) so they are not flagged.
+- **Template:** a new version is coming from the builder (better heading hierarchy and IDs). Do not add it as a sample until then.
+
+### Proposed (not yet agreed)
+
+- ID convention: sections `{h2 words}`; components `{component}-{nearest heading words}`; parts `{container id}-{part}-{item words}`. Lowercase, hyphenated, first five words, accents folded, `-2`/`-3` for repeats within a parent. Replaces the `-panel` suffix idea.
+- Findings carry a confidence tier: Definite / Check this / Human (checklist only).
+- Widen "ARIA points to nothing" to all references (`data-bs-target`, `href="#…"`, `for`, handler string arguments).
+
 ## Limits and next steps
 
 Automated checks cannot judge whether a label is helpful or content is structured meaningfully. They may also miss clicks added through JavaScript, or flag harmless ones, so those findings should say "check this". QA therefore keeps a short human checklist, including a keyboard test.
 
 - [ ] Agree the ID rule
-- [ ] Decide whether the tool holds a copy of the CMS shell, to catch ID and style clashes
+- [x] Decide whether the tool holds a copy of the CMS shell (decided: no)
 - [ ] Write the human QA checklist
 - [ ] Confirm the migration work includes adapted clickable controls
 - [ ] Collect real faulty code samples to test each rule

@@ -22,7 +22,7 @@ grouped repeats, a re-check diff, and a downloadable per-page report.
 
 ## Open decisions (from the brief)
 - [ ] Agree the ID rule
-- [ ] Decide whether the tool holds a copy of the CMS shell
+- [x] Decide whether the tool holds a copy of the CMS shell (no)
 - [ ] Write the human QA checklist
 - [ ] Confirm migration work covers adapted clickable controls
 - [ ] Collect faulty code samples for each rule
