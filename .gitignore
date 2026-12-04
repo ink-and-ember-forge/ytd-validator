@@ -1,0 +1,4 @@
+.DS_Store
+node_modules/
+# Real page code and generated reports may contain internal content; keep them out unless deliberately added
+reports/
